@@ -34,7 +34,6 @@ import git.prayoadmii.viaproxyplus.util.Proxy;
 import git.prayoadmii.viaproxyplus.util.logging.Logger;
 import net.lenni0451.commons.swing.GBC;
 import net.lenni0451.lambdaevents.EventHandler;
-import net.raphimc.viabedrock.api.BedrockProtocolVersion;
 import net.raphimc.vialegacy.api.LegacyProtocolVersion;
 
 import javax.swing.*;
@@ -249,12 +248,6 @@ public class GeneralTab extends UITab {
             ViaProxy.getSaveManager().save();
 
             ViaProxyWindow.showWarning("<html><div style='text-align: center;'>" + I18n.get("tab.general.warning.ban_warning.line1") + "<br><b>" + I18n.get("tab.general.warning.risk") + "</b></div></html>");
-        }
-        if (selectedVersion.equals(BedrockProtocolVersion.BEDROCK_LATEST) && ViaProxy.getSaveManager().uiSave.get("notice.bedrock_warning") == null) {
-            ViaProxy.getSaveManager().uiSave.put("notice.bedrock_warning", "true");
-            ViaProxy.getSaveManager().save();
-
-            ViaProxyWindow.showWarning("<html><div style='text-align: center;'>" + I18n.get("tab.general.warning.bedrock_warning.line1") + "<br><b>" + I18n.get("tab.general.warning.risk") + "</b></div></html>");
         }
 
         this.setComponentsEnabled(false);
